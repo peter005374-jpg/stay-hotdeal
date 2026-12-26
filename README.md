@@ -52,6 +52,16 @@ README.md             이 문서
 
 3. 커밋·푸시(또는 GitHub 웹 업로드) → 1~2분 안에 GitHub Pages에 반영됩니다.
 
+## 배포 · 수정 방법 (2026-12-26 현재)
+
+- 저장소: `peter005374-jpg/stay-hotdeal` (public) · GitHub Pages `main` / `/ (root)` · <https://peter005374-jpg.github.io/stay-hotdeal/>
+- Pickle의 GitHub 연결 토큰은 이 저장소에 **읽기 전용**이라(저장소 생성·`git push` 403) 파일 반영은 **GitHub 웹 업로드**로 합니다.
+  저장소 → `Add file` → `Upload files` (또는 `https://github.com/peter005374-jpg/stay-hotdeal/upload/main`) → 파일 끌어다 놓기 → `Commit changes`.
+  - 루트: `index.html`, `data.js`, `README.md`, `og-image.png`
+  - `assets` 폴더: `https://github.com/peter005374-jpg/stay-hotdeal/upload/main/assets` → `style.css`, `app.js`, `stay-NN.jpg`
+- 업로드 후 1~2분 안에 GitHub Pages가 자동 재빌드됩니다(우하단 `Deployments`/`Actions`의 `pages build and deployment` 성공 확인).
+- 같은 파일 이름으로 다시 업로드하면 덮어쓰기 커밋이 됩니다.
+
 ## NOL mate 제휴 링크로 교체할 때
 
 - 해당 항목의 `link` 를 NOL mate 제휴 링크로 바꾸고 `affiliate: true` 로 바꿉니다.
