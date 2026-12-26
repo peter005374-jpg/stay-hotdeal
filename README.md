@@ -1,0 +1,73 @@
+# 🌐 여기서 놀자 — 번호별 숙소 모음
+
+인스타그램 **여기서 놀자** (`@stay_hotdeal_kr`) 프로필에 거는 **번호제 숙소 특가 링크허브**입니다.
+GitHub Pages로 배포됩니다: <https://peter005374-jpg.github.io/stay-hotdeal/>
+
+- 댓글 `'여행'` 문의 → 번호(`[01]`, `[02]`)만 안내 → 이 페이지에서 번호·지역명 검색 → 숙소명·가격·예약 링크 확인
+- 다크 네이비 + 골드/옐로우 톤 (모바일 390px 최우선, 760px 이상 2열 카드)
+
+## 구성
+
+```
+index.html            페이지 마크업 (헤더 · 빠른 찾기 · 결과 · 숙소 카드 · 푸터 고지)
+data.js               숙소 데이터 (STAY_DATA) — 새 번호는 여기에 한 블록만 추가
+assets/style.css      스타일 (다크 네이비 #08111F + 골드 #F6C445)
+assets/app.js         렌더링 · 번호/지역 검색 · 번호 칩 필터 · #해시 딥링크 (의존성 없음)
+assets/stay-01.jpg    [01] 정동진 썬크루즈 호텔 대표 이미지 (800×600, 메타데이터 없음)
+assets/stay-02.jpg    [02] 토모노야 시그니처 료칸 남해 대표 이미지 (800×600, 메타데이터 없음)
+og-image.png          링크 공유(OG) 미리보기 이미지 1200×630
+README.md             이 문서
+```
+
+## 새 번호(03, 04 …) 추가 방법
+
+1. `assets/` 에 대표 이미지를 `stay-{두 자리 번호}.jpg` (**800×600 JPEG, EXIF·XMP·ICC 없음**)로 넣습니다.
+   - 이미지 준비 스크립트: `scripts/prep_stay_web.py` (워크스페이스 루트 기준) — 크롭 박스만 바꿔 쓰면 됩니다.
+   - 메타데이터 없는 새 JPEG로 저장(PIL 재인코딩)해서 원본 사진의 위치·기기 정보가 실리지 않게 합니다.
+2. `data.js` 의 `stays` 배열 **끝**에 항목을 추가합니다.
+
+   ```js
+   {
+     no: 3,
+     region: "속초",
+     theme: "설악 온천 리조트",
+     name: "숙소 이름",
+     rating: 4.8,
+     reviewCount: 1438,
+     dateLabel: "2027.1.5~6 평일",
+     discount: "37% 특가",
+     price: "175,950원~",
+     priceNote: "객실명 · 정가 280,000원",
+     extraNote: "주말 414,000원~",              // 없으면 ""
+     facts: ["포인트 1", "포인트 2"],
+     link: "https://nol.yanolja.com/stay/domestic/0000000?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06",
+     linkLabel: "NOL에서 가격 보기",
+     affiliate: false,
+     subLink: { label: "공식 홈페이지", url: "https://example.com/" },  // 없으면 null
+     image: "assets/stay-03.jpg",
+     imageAlt: "숙소 이미지 설명",
+     keywords: ["속초", "온천", "리조트"],
+   }
+   ```
+
+3. 커밋·푸시(또는 GitHub 웹 업로드) → 1~2분 안에 GitHub Pages에 반영됩니다.
+
+## NOL mate 제휴 링크로 교체할 때
+
+- 해당 항목의 `link` 를 NOL mate 제휴 링크로 바꾸고 `affiliate: true` 로 바꿉니다.
+- 그러면 예약 버튼 `rel` 이 `noopener noreferrer nofollow sponsored` 로 바뀌고, 썸네일 왼쪽 위에 `AD` 뱃지가 붙습니다.
+- 푸터의 제휴 고지 문구(`site.disclosures`)는 `index.html`에도 같은 문구가 들어 있으니 함께 유지합니다.
+
+## 검색 동작
+
+- `1`, `01`, `[01]`, `1호`, `1번` → 해당 번호만 표시
+- `강릉`, `남해`, `일출`, `료칸`, `자쿠지`, `썬크루즈`, `토모노야` 등 → 지역·테마·숙소명·키워드 부분 일치 (여러 단어는 모두 포함)
+- 상단 번호 칩(`전체` / `[01] 강릉` / `[02] 남해`)으로 바로 필터
+- `https://peter005374-jpg.github.io/stay-hotdeal/#01` 처럼 해시로 바로 열기 가능
+
+## 고지
+
+- ※ 이 페이지에는 제휴 링크(NOL mate 등)가 포함될 수 있으며, 링크를 통한 예약 발생 시 일정액의 수수료를 제공받습니다.
+- ※ 가격·잔여 객실은 2026-12-26 검색 기준이며 실시간으로 변동됩니다.
+- 이미지: 숙소 공식 홍보 이미지(또는 제휴 플랫폼 등록 이미지) 클린 컷. 인스타 게시물의 문구 오버레이·로고·주소는 넣지 않았습니다.
+- 가격·객실 근거: `work/travel-carousel/east-coast-sunrise-20261226.md`, `work/travel-carousel/winter-hotspring-20261226.md`

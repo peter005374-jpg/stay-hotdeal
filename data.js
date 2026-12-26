@@ -1,0 +1,91 @@
+/*
+ * 여기서 놀자(@stay_hotdeal_kr) — 번호별 숙소 모음 데이터
+ *
+ * 새 숙소(03, 04 …)를 추가할 때는 stays 배열 끝에 항목 블록 하나만 추가하면 됩니다.
+ * (페이지가 번호 오름차순으로 정렬하므로, 인스타 게시 순서대로 no를 매기면 됩니다.)
+ *
+ * 필드 설명
+ *   no          번호 (숫자). 화면에는 [01]처럼 두 자리로 표시 · 검색 "1" / "01" / "[01]" / "1호" 모두 매칭
+ *   region      지역 (예: "강릉")
+ *   theme       한 줄 테마 (예: "동해 일출 숙소")
+ *   name        숙소명
+ *   rating      평점 (숫자, 예: 4.6)
+ *   reviewCount 후기 수 (숫자)
+ *   dateLabel   가격 기준 날짜 (예: "2027.1.5~6 평일")
+ *   discount    할인 배지 문구 (예: "56% 특가")
+ *   price       대표 가격 문구 (예: "88,000원~")
+ *   priceNote   가격 보조 문구 (객실명·정가 등)
+ *   extraNote   가격 아래 추가 안내 (없으면 "")
+ *   facts       핵심 포인트 배열 (카드에 체크 목록으로 표시)
+ *   link        예약·가격 링크 — NOL mate 가입 후에는 제휴 링크로 교체
+ *   linkLabel   예약 버튼 문구
+ *   affiliate   제휴 링크 여부 — false면 일반 링크(noopener noreferrer),
+ *               true로 바꾸면 rel에 "nofollow sponsored"가 붙고 썸네일에 "AD" 뱃지가 표시됩니다.
+ *   subLink     보조 링크 { label, url } — 없으면 null
+ *   image       assets/ 안 대표 이미지 (800×600 JPEG, 메타데이터 없음)
+ *   imageAlt    이미지 대체 텍스트
+ *   keywords    검색용 키워드 배열
+ */
+window.STAY_DATA = {
+  site: {
+    title: "여기서 놀자",
+    handle: "@stay_hotdeal_kr",
+    instagramUrl: "https://www.instagram.com/stay_hotdeal_kr/",
+    tagline: "매일 오늘 제일 싼 숙소만 픽 · 번호로 바로 찾기",
+    updated: "2026-12-26",
+    disclosures: [
+      "※ 이 페이지에는 제휴 링크(NOL mate 등)가 포함될 수 있으며, 링크를 통한 예약 발생 시 일정액의 수수료를 제공받습니다.",
+      "※ 가격·잔여 객실은 2026-12-26 검색 기준이며 실시간으로 변동됩니다.",
+    ],
+  },
+  stays: [
+    {
+      no: 1,
+      region: "강릉",
+      theme: "동해 일출 숙소",
+      name: "정동진 썬크루즈 호텔",
+      rating: 4.6,
+      reviewCount: 4352,
+      dateLabel: "2027.1.5~6 평일",
+      discount: "56% 특가",
+      price: "88,000원~",
+      priceNote: "일출 하프오션뷰 · 정가 200,000원",
+      extraNote: "오션뷰 121,000원~ · 주말(1.9~10) 187,000원~",
+      facts: [
+        "객실 창가 그대로 동해 일출",
+        "1인 투숙 불가 · 전망은 객실 배정에 따라 다를 수 있어요",
+      ],
+      link: "https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06",
+      linkLabel: "NOL에서 가격 보기",
+      affiliate: false,
+      subLink: { label: "공식 홈페이지", url: "https://www.esuncruise.com/" },
+      image: "assets/stay-01.jpg",
+      imageAlt: "정동진 썬크루즈 호텔 객실 창가로 보이는 동해 일출",
+      keywords: ["강릉", "정동진", "동해", "일출", "썬크루즈", "오션뷰", "하프오션뷰", "호텔", "바다", "해돋이"],
+    },
+    {
+      no: 2,
+      region: "남해",
+      theme: "바다 노천 자쿠지 료칸",
+      name: "토모노야 시그니처 료칸 남해",
+      rating: 4.2,
+      reviewCount: 202,
+      dateLabel: "2027.1.5~6 평일",
+      discount: "25% 반짝특가",
+      price: "229,500원",
+      priceNote: "다다미 더블 · 정가 308,000원 · 2인 조식·석식 포함",
+      extraNote: "전 객실 히노끼 욕조 · 바다 보이는 노천 자쿠지(유료·예약제 15:00~20:00)",
+      facts: [
+        "2인 조식·석식 객실 제공",
+        "전 객실 히노끼 욕조 · 바다 전망 다다미 료칸",
+      ],
+      link: "https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06",
+      linkLabel: "NOL에서 가격 보기",
+      affiliate: false,
+      subLink: { label: "공식 홈페이지", url: "https://tomonoyanh.co.kr/" },
+      image: "assets/stay-02.jpg",
+      imageAlt: "토모노야 시그니처 료칸 남해 바다 보이는 노천 자쿠지",
+      keywords: ["남해", "온천", "료칸", "자쿠지", "히노끼", "노천탕", "토모노야", "바다", "조식", "석식", "창선"],
+    },
+  ],
+};
