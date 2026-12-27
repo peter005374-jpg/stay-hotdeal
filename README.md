@@ -15,6 +15,7 @@ assets/style.css      스타일 (다크 네이비 #08111F + 골드 #F6C445)
 assets/app.js         렌더링 · 번호/지역 검색 · 번호 칩 필터 · #해시 딥링크 (의존성 없음)
 assets/stay-01.jpg    [01] 정동진 썬크루즈 호텔 대표 이미지 (800×600, 메타데이터 없음)
 assets/stay-02.jpg    [02] 토모노야 시그니처 료칸 남해 대표 이미지 (800×600, 메타데이터 없음)
+assets/stay-03.jpg    [03] 호텔 센트럴베이 광안리 대표 이미지 (800×600, 메타데이터 없음)
 og-image.png          링크 공유(OG) 미리보기 이미지 1200×630
 README.md             이 문서
 ```
@@ -78,6 +79,6 @@ README.md             이 문서
 ## 고지
 
 - ※ 이 페이지에는 제휴 링크(NOL mate 등)가 포함될 수 있으며, 링크를 통한 예약 발생 시 일정액의 수수료를 제공받습니다.
-- ※ 가격·잔여 객실은 2026-12-26 검색 기준이며 실시간으로 변동됩니다.
+- ※ 가격·잔여 객실은 2026-12-26~27 검색 기준이며 실시간으로 변동됩니다.
 - 이미지: 숙소 공식 홍보 이미지(또는 제휴 플랫폼 등록 이미지) 클린 컷. 인스타 게시물의 문구 오버레이·로고·주소는 넣지 않았습니다.
-- 가격·객실 근거: `work/travel-carousel/east-coast-sunrise-20261226.md`, `work/travel-carousel/winter-hotspring-20261226.md`
+- 가격·객실 근거: `work/travel-carousel/east-coast-sunrise-20261226.md`, `work/travel-carousel/winter-hotspring-20261226.md`, `work/travel-carousel/shorts03-meta.txt`
