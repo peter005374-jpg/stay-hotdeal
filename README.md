@@ -69,6 +69,22 @@ README.md             이 문서
 - 그러면 예약 버튼 `rel` 이 `noopener noreferrer nofollow sponsored` 로 바뀌고, 썸네일 왼쪽 위에 `AD` 뱃지가 붙습니다.
 - 푸터의 제휴 고지 문구(`site.disclosures`)는 `index.html`에도 같은 문구가 들어 있으니 함께 유지합니다.
 
+### 2026-12-28 네이버 여행 커넥트 링크로 교체 완료
+
+- `[01]~[05]` 예약 버튼을 김효조님이 네이버 앱(브랜드 커넥트 → 여행 커넥트)에서 발급한 4% 제휴 단축 링크(`naver.me`)로 교체하고 `affiliate: true` 적용 (버튼 문구: `네이버 호텔에서 최저가 비교`, 보조 링크는 그대로 유지).
+- 링크별 실제 연결 숙소 검증 결과 (2026-12-28, `naver.me` → `brandconnect.naver.com/connect/{id}` → `gw-brandconnect` redirect → `hotels.naver.com` 상품 페이지 제목):
+  - `[01]` 정동진 썬크루즈 호텔 → <https://naver.me/xwoIpONr> → 썬크루즈 호텔&리조트 (상품 `1_11731892`)
+  - `[02]` 토모노야 시그니처 료칸 남해 → <https://naver.me/I5wYfnl1> → 토모노야 시그니처 료칸 남해 AB (상품 `1_1448713754`)
+  - `[03]` 호텔 센트럴베이 광안리 → <https://naver.me/GgUbz1vU> → 호텔센트럴베이 (상품 `1_1479586940`)
+  - `[04]` 씨사이드 인 여수 호텔 앤 리조트 → <https://naver.me/Ghw6kBUU> → 씨사이드인여수호텔앤리조트 (상품 `1_1755515016`)
+  - `[05]` 리슈빌 시그니처 호텔 앤 리조트 → <https://naver.me/59lr5dV4> → 리슈빌시그니처 (상품 `1_2009005267`)
+- 교체 전 사용하던 NOL 링크 백업 (2027-01-05~06, 2인):
+  - `[01]` <https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[02]` <https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[03]` <https://nol.yanolja.com/stay/domestic/1000110235?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[04]` <https://nol.yanolja.com/stay/domestic/10045743?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[05]` <https://nol.yanolja.com/stay/domestic/10065947?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+
 ## 검색 동작
 
 - `1`, `01`, `[01]`, `1호`, `1번` → 해당 번호만 표시
@@ -78,7 +94,8 @@ README.md             이 문서
 
 ## 고지
 
-- ※ 이 페이지에는 제휴 링크(NOL mate 등)가 포함될 수 있으며, 링크를 통한 예약 발생 시 일정액의 수수료를 제공받습니다.
-- ※ 가격·잔여 객실은 2026-12-26~27 검색 기준이며 실시간으로 변동됩니다.
+- ※ 이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 예약 발생 시 수수료를 제공받습니다.
+- ※ 이 페이지에는 제휴 링크(네이버 여행 커넥트·NOL mate 등)가 포함될 수 있으며, 링크를 통한 예약 발생 시 일정액의 수수료를 제공받습니다.
+- ※ 가격·잔여 객실은 2026-12-26~28 검색 기준이며 실시간으로 변동됩니다.
 - 이미지: 숙소 공식 홍보 이미지(또는 제휴 플랫폼 등록 이미지) 클린 컷. 인스타 게시물의 문구 오버레이·로고·주소는 넣지 않았습니다.
 - 가격·객실 근거: `work/travel-carousel/east-coast-sunrise-20261226.md`, `work/travel-carousel/winter-hotspring-20261226.md`, `work/travel-carousel/shorts03-meta.txt`
