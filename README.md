@@ -71,7 +71,7 @@ README.md             이 문서
 
 ### 2026-12-28 네이버 여행 커넥트 링크로 교체 완료
 
-- `[01]~[06]` 예약 버튼을 김효조님이 네이버 앱(브랜드 커넥트 → 여행 커넥트)에서 발급한 4% 제휴 단축 링크(`naver.me`)로 교체하고 `affiliate: true` 적용 (버튼 문구: `네이버 호텔에서 최저가 비교`, 보조 링크는 그대로 유지).
+- `[01]~[07]` 예약 버튼을 김효조님이 네이버 앱(브랜드 커넥트 → 여행 커넥트)에서 발급한 4% 제휴 단축 링크(`naver.me`)로 교체하고 `affiliate: true` 적용 (버튼 문구: `네이버 호텔에서 최저가 비교`, 보조 링크는 그대로 유지).
 - 링크별 실제 연결 숙소 검증 결과 (2026-12-28, `naver.me` → `brandconnect.naver.com/connect/{id}` → `gw-brandconnect` redirect → `hotels.naver.com` 상품 페이지 제목):
   - `[01]` 정동진 썬크루즈 호텔 → <https://naver.me/xwoIpONr> → 썬크루즈 호텔&리조트 (상품 `1_11731892`)
   - `[02]` 토모노야 시그니처 료칸 남해 → <https://naver.me/I5wYfnl1> → 토모노야 시그니처 료칸 남해 AB (상품 `1_1448713754`)
@@ -79,6 +79,7 @@ README.md             이 문서
   - `[04]` 씨사이드 인 여수 호텔 앤 리조트 → <https://naver.me/Ghw6kBUU> → 씨사이드인여수호텔앤리조트 (상품 `1_1755515016`)
   - `[05]` 리슈빌 시그니처 호텔 앤 리조트 → <https://naver.me/59lr5dV4> → 리슈빌시그니처 (상품 `1_2009005267`)
   - `[06]` 라한셀렉트 경주 → <https://naver.me/x9VytOnd> → hotels.naver.com `11609515` 「라한셀렉트 경주」 · 2026-12-28 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261228-06-ad-badge.png` · 웹 업로드 커밋 `36e626e`, 로컬 `6e43822`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3001175?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[07]` 제주 봄그리고가을 호텔&리조트 → <https://naver.me/5MvRc7sl> → hotels.naver.com `19558302` 「봄 그리고 가을리조트」(제주 서귀포시 성산읍 해맞이해안로 2660 · 2027-01-05~06 2인 최저 67,041원~) · 2026-12-29 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261229-07-ad-badge.png` · 로컬 커밋 `8d49f3c`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3001285?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
 - 교체 전 사용하던 NOL 링크 백업 (2027-01-05~06, 2인):
   - `[01]` <https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[02]` <https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
@@ -92,7 +93,7 @@ README.md             이 문서
 - 2027-01-05(화)~06(수) 1박 성인 2인 · NOL 회원가: **A동 4층 디럭스 더블 오션뷰(2인) 정상가 300,000원 → 77% 반짝특가 67,500원** (A동 3층 패밀리 트윈 오션뷰(4인) 67,500원 77% · A동 2층 디럭스 트윈 오션뷰(4인·취사가능) 77,000원 · A동 1층 패밀리 트윈 가든뷰(4인·취사가능) 61,380원 69% · B동 주니어 스위트 오션뷰(6인) 195,300원 51% · B동 로얄 스위트 오션뷰-월풀불포함(4인) 227,850원 64% · 주말 1.9~10도 67,500원~ · 여기어때 92,000원)
 - 현재 링크: NOL <https://nol.yanolja.com/stay/domestic/3001285?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06> · `affiliate: false` · 보조 링크 여기어때 <https://www.yeogi.com/domestic-accommodations/7255?checkIn=2027-01-05&checkOut=2027-01-06&personal=2>
 - 썸네일: `assets/stay-07.jpg` (800×600 · 메타데이터 없음 · 훅 컷 4:3 크롭)
-- **네이버 여행 커넥트 4% 링크 교체 대기**: 숙소명 **제주 봄그리고가을 호텔&리조트**(검색어: 봄그리고가을) → 사용자가 폰 네이버 앱에서 링크 발급 시 `no: 7`의 `link`를 `naver.me` URL로, `linkLabel`을 `"네이버 호텔에서 최저가 비교"`로, `affiliate: true`로 교체.
+- **네이버 여행 커넥트 4% 링크 교체 완료(2026-12-29)**: `no: 7` `link` = <https://naver.me/5MvRc7sl>, `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true` (여기어때 `subLink` 유지).
 - 참고: 야외수영장은 5월 1일~10월 12일만 운영(겨울 미운영) · 일부 객실만 취사 가능 · 일부 객실에서 우도·성산일출봉 오션뷰 · 3월 A동 리뉴얼 예정.
 
 ## 검색 동작
