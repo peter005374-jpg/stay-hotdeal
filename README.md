@@ -71,7 +71,7 @@ README.md             이 문서
 
 ### 2026-12-28 네이버 여행 커넥트 링크로 교체 완료
 
-- `[01]~[07]` 예약 버튼을 김효조님이 네이버 앱(브랜드 커넥트 → 여행 커넥트)에서 발급한 4% 제휴 단축 링크(`naver.me`)로 교체하고 `affiliate: true` 적용 (버튼 문구: `네이버 호텔에서 최저가 비교`, 보조 링크는 그대로 유지).
+- `[01]~[08]` 예약 버튼을 김효조님이 네이버 앱(브랜드 커넥트 → 여행 커넥트)에서 발급한 4% 제휴 단축 링크(`naver.me`)로 교체하고 `affiliate: true` 적용 (버튼 문구: `네이버 호텔에서 최저가 비교`, 보조 링크는 그대로 유지).
 - 링크별 실제 연결 숙소 검증 결과 (2026-12-28, `naver.me` → `brandconnect.naver.com/connect/{id}` → `gw-brandconnect` redirect → `hotels.naver.com` 상품 페이지 제목):
   - `[01]` 정동진 썬크루즈 호텔 → <https://naver.me/xwoIpONr> → 썬크루즈 호텔&리조트 (상품 `1_11731892`)
   - `[02]` 토모노야 시그니처 료칸 남해 → <https://naver.me/I5wYfnl1> → 토모노야 시그니처 료칸 남해 AB (상품 `1_1448713754`)
@@ -80,6 +80,7 @@ README.md             이 문서
   - `[05]` 리슈빌 시그니처 호텔 앤 리조트 → <https://naver.me/59lr5dV4> → 리슈빌시그니처 (상품 `1_2009005267`)
   - `[06]` 라한셀렉트 경주 → <https://naver.me/x9VytOnd> → hotels.naver.com `11609515` 「라한셀렉트 경주」 · 2026-12-28 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261228-06-ad-badge.png` · 웹 업로드 커밋 `36e626e`, 로컬 `6e43822`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3001175?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[07]` 제주 봄그리고가을 호텔&리조트 → <https://naver.me/5MvRc7sl> → hotels.naver.com `19558302` 「봄 그리고 가을리조트」(제주 서귀포시 성산읍 해맞이해안로 2660 · 2027-01-05~06 2인 최저 67,041원~) · 2026-12-29 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261229-07-ad-badge.png` · 로컬 커밋 `8d49f3c`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3001285?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[08]` 거제 프래밀리 풀빌라 앤 호텔 → <https://naver.me/GEdoFXi4> → hotels.naver.com `37555589` 「프래밀리풀빌라호텔」(경남 거제시 일운면 거제대로 2308 · 2성급 · 2027-01-05~06 1박 2인 60,660원~) · 2026-12-29 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261229-08-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3013212?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
 - 교체 전 사용하던 NOL 링크 백업 (2027-01-05~06, 2인):
   - `[01]` <https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[02]` <https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
@@ -103,7 +104,7 @@ README.md             이 문서
 - 현재 링크: NOL <https://nol.yanolja.com/stay/domestic/3013212?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06> · `affiliate: false` · 보조 링크 여기어때 <https://www.yeogi.com/domestic-accommodations/7526?checkIn=2027-01-05&checkOut=2027-01-06&personal=2>
 - 썸네일: `assets/stay-08.jpg` (800×600 · 메타데이터 없음 · 루프탑 온수풀 주간 컷 4:3 크롭)
 - 365일 루프탑 온수풀 · 노천스파·사우나·자쿠지(호텔동 기준 인원 무료 · 15:00~21:30) · 와현해수욕장 차 2분 · 풀빌라 7종 개인 수영장(미온수 30도 1회 100,000원 사전예약) · 조식 뷔페 성인 18,000원 · 12.31(목) 17:00 전 취소 시 수수료 50%
-- **네이버 여행 커넥트 4% 링크 교체 대기**: 숙소명 **거제 프래밀리 풀빌라 앤 호텔** (검색어: 프래밀리) → 사용자가 폰 네이버 앱(브랜드 커넥트 → 여행 커넥트)에서 링크 발급 → data.js no:8의 link를 naver.me URL로, linkLabel "네이버 호텔에서 최저가 비교", affiliate:true로 교체.
+- **네이버 여행 커넥트 4% 링크 교체 완료(2026-12-29)**: `no: 8` `link` = <https://naver.me/GEdoFXi4>, `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true` (여기어때 `subLink` 유지).
 
 ## 검색 동작
 
