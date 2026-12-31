@@ -83,6 +83,7 @@ README.md             이 문서
   - `[08]` 거제 프래밀리 풀빌라 앤 호텔 → <https://naver.me/GEdoFXi4> → hotels.naver.com `37555589` 「프래밀리풀빌라호텔」(경남 거제시 일운면 거제대로 2308 · 2성급 · 2027-01-05~06 1박 2인 60,660원~) · 2026-12-29 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261229-08-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3013212?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[09]` 켄싱턴호텔 평창 → <https://naver.me/52aK56AB> → hotels.naver.com `37230621` 「켄싱턴호텔 평창」(강원 평창군 진부면 진고개로 231 · 5성급 · 네이버 4.0/5) · 2026-12-30 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261230-09-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3000675?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[10]` 통영 스탠포드 호텔앤리조트 → <https://naver.me/5imDVmnd> → hotels.naver.com `1104350668` 「스탠포드호텔앤리조트」(경남 통영시 도남로 347 · 4성급 · 네이버 4.5/5) · 2026-12-30 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261230-10-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3012725?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
+  - `[12]` 한옥 풀빌라 가평재 → <https://naver.me/FLE7Y3rv> → hotels.naver.com `1660874232` 「한옥 풀빌라 가평재」(경기 가평군 상면 원흥길 76-40 · 2급 · 호텔스컴바인 9.2/10 · 링크 랜딩은 2027-01-07~08 2인 기준) · 2026-12-31 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261231-12-ad-badge.png`) · 교체 전 링크 <https://hotels.naver.com/accommodation/search/detail/domestic/1660874232?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · 보조 링크 NOL 유지
 - 교체 전 사용하던 NOL 링크 백업 (2027-01-05~06, 2인):
   - `[01]` <https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[02]` <https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
@@ -142,7 +143,7 @@ README.md             이 문서
 - 현재 링크: 네이버 호텔 <https://hotels.naver.com/accommodation/search/detail/domestic/1660874232?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · `affiliate: false` · 보조 링크 NOL <https://nol.yanolja.com/stay/domestic/10067866?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
 - 썸네일: `assets/stay-12.jpg` (800×600 · 메타데이터 없음 · 훅 컷(한옥 창 너머 산 + 실내 옹기풀) 4:3 크롭)
 - 전 객실 독채 한옥 10채(채마다 개별 마당) · 전통 흙가마에서 구운 3.3×3.6m 옹기 POOL(실내·미온수 33℃까지 50,000원 현장결제·9:30~22:00·제7·8채는 없음) · 탁 트인 산 전망(운악산) · 계곡 인접 · 실내 정글짐·트램플린 · 침대룸(킹1)+온돌룸+거실+화장실 1 · 벽난로 25,000원 · 야외 불멍 20,000원 · 개별 바베큐 25,000원(4인 이하) · 추가 인원 1인 20,000원(만 7세 이하 15,000원·만 2세 이하 무료) · 체크인 15:00 / 체크아웃 11:00 · 경기 가평군 상면 원흥길 76-40
-- **네이버 여행 커넥트 4% 링크 교체 대기**: 숙소명 「한옥 풀빌라 가평재」(네이버 호텔 등록 id 1660874232 확인) — 발급되면 `no: 12` `link` = naver.me URL, `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true`로 교체.
+- **네이버 여행 커넥트 4% 링크 교체 완료(2026-12-31)**: `no: 12` `link` = <https://naver.me/FLE7Y3rv> (→ hotels.naver.com `1660874232` 「한옥 풀빌라 가평재」), `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true` (보조 링크 NOL 유지).
 
 ## 검색 동작
 
