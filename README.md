@@ -85,6 +85,7 @@ README.md             이 문서
   - `[10]` 통영 스탠포드 호텔앤리조트 → <https://naver.me/5imDVmnd> → hotels.naver.com `1104350668` 「스탠포드호텔앤리조트」(경남 통영시 도남로 347 · 4성급 · 네이버 4.5/5) · 2026-12-30 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261230-10-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3012725?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[12]` 한옥 풀빌라 가평재 → <https://naver.me/FLE7Y3rv> → hotels.naver.com `1660874232` 「한옥 풀빌라 가평재」(경기 가평군 상면 원흥길 76-40 · 2급 · 호텔스컴바인 9.2/10 · 링크 랜딩은 2027-01-07~08 2인 기준) · 2026-12-31 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261231-12-ad-badge.png`) · 교체 전 링크 <https://hotels.naver.com/accommodation/search/detail/domestic/1660874232?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · 보조 링크 NOL 유지
   - `[13]` 도화온천풀빌라 → <https://naver.me/5746qUot> → hotels.naver.com `1931668880` 「도화온천풀빌라」(전남광주 구례군 산동면 관산구산길 14-28 · 2급 · 0507-1354-4487 · 링크 랜딩은 2027-01-08~09 2인 기준 3관 354,000원) · 2027-01-01 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20270101-13-ad-badge.png`) · 교체 전 링크 <https://hotels.naver.com/accommodation/search/detail/domestic/1931668880?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · 보조 링크 NOL 유지
+  - `[14]` 빌라코지 풀빌라 → <https://naver.me/xk9v7GDY> → hotels.naver.com `1820753009` 「빌라코지 풀빌라」(경기 가평군 청평면 호반로 753-7 · 2성급) · 2027-01-01 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20270101-14-aff.png`) · 교체 전 링크 <https://hotels.naver.com/accommodation/search/detail/domestic/1820753009?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · 보조 링크 NOL 유지
 - 교체 전 사용하던 NOL 링크 백업 (2027-01-05~06, 2인):
   - `[01]` <https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[02]` <https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
@@ -163,7 +164,7 @@ README.md             이 문서
 - 현재 링크: 네이버 호텔 <https://hotels.naver.com/accommodation/search/detail/domestic/1820753009?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · `affiliate: false` · 보조 링크 NOL <https://nol.yanolja.com/stay/domestic/10054623?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
 - 썸네일: `assets/stay-14.jpg` (800×600 · 메타데이터 없음 · 훅 컷(청평호 리버뷰 실내 온수풀) 4:3 크롭)
 - 전 객실 청평호 리버뷰 · 2023년 7월 신축 · 전 객실 프라이빗 온수풀(8개 호실) · 402호 히노끼탕 · 202호 창가 원형 욕조 · 인피니티풀은 4월 중순~10월 중순 운영 · 체크인 15:00 / 체크아웃 11:00 · 경기 가평군 청평면 호반로 753-7
-- **네이버 여행 커넥트 4% 링크 교체 대기**: 숙소명 **빌라코지 풀빌라** (검색어: 빌라코지 / 빌라코지 풀빌라) — 네이버 호텔 등재 확인됨(id 1820753009).
+- **네이버 여행 커넥트 4% 링크 교체 완료(2027-01-01)**: `no: 14` `link` = <https://naver.me/xk9v7GDY> (→ hotels.naver.com `1820753009` 「빌라코지 풀빌라」), `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true` (보조 링크 NOL 유지).
 
 ## 검색 동작
 
