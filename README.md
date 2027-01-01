@@ -84,6 +84,7 @@ README.md             이 문서
   - `[09]` 켄싱턴호텔 평창 → <https://naver.me/52aK56AB> → hotels.naver.com `37230621` 「켄싱턴호텔 평창」(강원 평창군 진부면 진고개로 231 · 5성급 · 네이버 4.0/5) · 2026-12-30 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261230-09-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3000675?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[10]` 통영 스탠포드 호텔앤리조트 → <https://naver.me/5imDVmnd> → hotels.naver.com `1104350668` 「스탠포드호텔앤리조트」(경남 통영시 도남로 347 · 4성급 · 네이버 4.5/5) · 2026-12-30 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261230-10-ad-badge.png`) · 교체 전 NOL 링크 <https://nol.yanolja.com/stay/domestic/3012725?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[12]` 한옥 풀빌라 가평재 → <https://naver.me/FLE7Y3rv> → hotels.naver.com `1660874232` 「한옥 풀빌라 가평재」(경기 가평군 상면 원흥길 76-40 · 2급 · 호텔스컴바인 9.2/10 · 링크 랜딩은 2027-01-07~08 2인 기준) · 2026-12-31 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20261231-12-ad-badge.png`) · 교체 전 링크 <https://hotels.naver.com/accommodation/search/detail/domestic/1660874232?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · 보조 링크 NOL 유지
+  - `[13]` 도화온천풀빌라 → <https://naver.me/5746qUot> → hotels.naver.com `1931668880` 「도화온천풀빌라」(전남광주 구례군 산동면 관산구산길 14-28 · 2급 · 0507-1354-4487 · 링크 랜딩은 2027-01-08~09 2인 기준 3관 354,000원) · 2027-01-01 라이브 반영 확인(AD 뱃지 · 버튼 라벨 · `rel="noopener noreferrer nofollow sponsored"` · 스크린샷 `_check/live-20270101-13-ad-badge.png`) · 교체 전 링크 <https://hotels.naver.com/accommodation/search/detail/domestic/1931668880?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · 보조 링크 NOL 유지
 - 교체 전 사용하던 NOL 링크 백업 (2027-01-05~06, 2인):
   - `[01]` <https://nol.yanolja.com/stay/domestic/1000114130?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
   - `[02]` <https://nol.yanolja.com/stay/domestic/10046481?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
@@ -152,7 +153,7 @@ README.md             이 문서
 - 현재 링크: 네이버 호텔 <https://hotels.naver.com/accommodation/search/detail/domestic/1931668880?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · `affiliate: false` · 보조 링크 NOL <https://nol.yanolja.com/stay/domestic/10052173?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
 - 썸네일: `assets/stay-13.jpg` (800×600 · 메타데이터 없음 · 훅 컷(김 서린 프라이빗 노천탕) 4:3 크롭)
 - 전 객실 독채 5채(1~4관 최대 5인·5관 최대 6인) · 국내 유일 게르마늄 천연 온천수 · 매일 전수교체 · 프라이빗 노천탕 1회 50,000원(현장결제·입실 후 저녁 7시 전 급수·약 2시간) · 개별 온천수영장 미온수 33도 200,000원 / 냉천수 70,000원 · 추가 성인 50,000원 / 소인 40,000원(24개월 미만 무료) · 바비큐 30,000원 · 석식 2인 70,000원 · 체크인 16:00 / 체크아웃 11:00 · 전남 구례군 산동면 관산구산길 14-28
-- **네이버 여행 커넥트 4% 링크 교체 대기**: 숙소명 「도화온천풀빌라」(네이버 호텔 id 1931668880 · 2성급) — 발급되면 `no: 13` `link` = naver.me URL, `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true`로 교체.
+- **네이버 여행 커넥트 4% 링크 교체 완료(2027-01-01)**: `no: 13` `link` = <https://naver.me/5746qUot> (→ hotels.naver.com `1931668880` 「도화온천풀빌라」), `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true` (보조 링크 NOL 유지).
 
 ## 검색 동작
 
