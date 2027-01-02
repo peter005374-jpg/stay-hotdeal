@@ -173,7 +173,7 @@ README.md             이 문서
 - 현재 링크: 네이버 호텔 <https://hotels.naver.com/accommodation/search/detail/domestic/1185082594?dCheckIn=2027-01-05&dCheckOut=2027-01-06&dAdultCnt=2> · `affiliate: false` · 보조 링크 NOL <https://nol.yanolja.com/stay/domestic/10044893?adultCount=2&checkInDate=2027-01-05&checkOutDate=2027-01-06>
 - 썸네일: `assets/stay-15.jpg` (800×600 · 메타데이터 없음 · 훅 컷(개인 미온수 수영장과 창밖 초록 산) 4:3 크롭)
 - 하루 한 팀 3층 독채(231.4㎡·침실 3) · 1층 거실 옆 개인 미온수 수영장(입실~퇴실 온도 유지·튜브 구비) · 마당 화로 불멍 · 실내 숯불 바비큐장 · 잔디 정원 · 체크인 15:00~22:00 / 체크아웃 11:00 · 반려동물 불가 · 전 객실 금연
-- **여행 커넥트 4% 링크 교체 대기**: 검색어 **가온재독채풀빌라**(또는 가온재 / 강화도 가온재) — 네이버 호텔 등재 확인(id 1185082594)
+- **네이버 여행 커넥트 4% 링크 교체 완료(2027-01-02)**: `no: 15` `link` = <https://naver.me/FhugERhQ> (→ hotels.naver.com `1185082594` 「가온재독채풀빌라」 · 인천 강화군 삼산면 삼산북로263번길 47-14 · 3급 · `dtm_source=brandconnect&dtm_medium=affiliate` · 랜딩 2027-01-09~10 2인 기준, 도착지 일치 확인 · 랜딩 스크린샷 `work/stay-hotdeal-site/_check/naver-FhugERhQ-landing-20270102.png`), `linkLabel` = `네이버 호텔에서 최저가 비교`, `affiliate: true` (보조 링크 NOL 유지).
 
 ## 검색 동작
 
